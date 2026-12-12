@@ -1,0 +1,12 @@
+[package]
+name = "tharujamaanu"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Hassaan Abdul Razzaq"]
+license = "MIT"
+description = "Dhivehi-first (Thaana) typography setup and helpers for the Tharujamaanu font in Typst."
+repository = "https://github.com/maaldheefee/typst-tharujamaanu"
+keywords = ["dhivehi", "thaana", "tharujamaanu", "rtl", "typography", "maldives"]
+categories = ["text", "utility"]
+compiler = "0.13.0"
+exclude = ["examples/*", "tests/*", "skills/*"]
